@@ -253,6 +253,12 @@ ${replace}/959986618
 ${replace}/958475356
 #EXTINF:-1 tvg-id="梨园频道" tvg-name="梨园频道" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/344/202604101045_1774936529944_H32_1080.webp" group-title="纪实",梨园频道
 ${replace}/961930369
+#EXTINF:-1 tvg-id="亚特兰大VS热那亚" tvg-name="意甲 亚特兰大VS热那亚 全场回放（乔迁） 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" group-title="体育-昨天",意甲 亚特兰大VS热那亚 全场回放（乔迁） 01:25
+${replace}/970423779
+#EXTINF:-1 tvg-id="亚特兰大VS热那亚" tvg-name="意甲 亚特兰大VS热那亚 全场回放（AI智慧观赛） 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" group-title="体育-昨天",意甲 亚特兰大VS热那亚 全场回放（AI智慧观赛） 01:25
+${replace}/970423782
+#EXTINF:-1 tvg-id="亚特兰大VS热那亚" tvg-name="意甲 亚特兰大VS热那亚 全场回放（智能解说） 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" group-title="体育-昨天",意甲 亚特兰大VS热那亚 全场回放（智能解说） 01:25
+${replace}/970423794
 #EXTINF:-1 tvg-id="雷佩凡4-3高阳 姚朋成止步首轮" tvg-name="斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】尼尔·罗伯逊4-2姚朋成（陶哲铭） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-昨天",斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】尼尔·罗伯逊4-2姚朋成（陶哲铭） 03:00
 ${replace}/970426204
 #EXTINF:-1 tvg-id="雷佩凡4-3高阳 姚朋成止步首轮" tvg-name="斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】马克·艾伦4-0马丁·奥德奈尔（赛场原声） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-昨天",斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】马克·艾伦4-0马丁·奥德奈尔（赛场原声） 03:00
@@ -369,7 +375,7 @@ ${replace}/970445813
 ${replace}/970446478
 #EXTINF:-1 tvg-id="NBA精彩重播：76人vs魔术" tvg-name="NBA经典赛事 NBA精彩重播：76人vs魔术 全场回放（杨健、巩晓彬、曾令旭、佳依） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png" group-title="体育-昨天",NBA经典赛事 NBA精彩重播：76人vs魔术 全场回放（杨健、巩晓彬、曾令旭、佳依） 18:00
 ${replace}/970433099
-#EXTINF:-1 tvg-id="透过积分看乒坛！畅聊新旧两套世界排名" tvg-name="乒乓狂想 透过积分看乒坛！畅聊新旧两套世界排名 全场回放（刘国正、侯英超、程靖淇、周冠达） 18:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/11/23/77TI05TB63NC.png" group-title="体育-昨天",乒乓狂想 透过积分看乒坛！畅聊新旧两套世界排名 全场回放（刘国正、侯英超、程靖淇、周冠达） 18:00
+#EXTINF:-1 tvg-id="透过积分看乒坛！畅聊新旧两套世界排名" tvg-name="乒乓狂想 透过积分看乒坛！畅聊新旧两套世界排名 全场回放（刘国正、侯英超、程靖淇、周冠达） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/20/100000001075106157ba.png" group-title="体育-昨天",乒乓狂想 透过积分看乒坛！畅聊新旧两套世界排名 全场回放（刘国正、侯英超、程靖淇、周冠达） 18:00
 ${replace}/970446046
 #EXTINF:-1 tvg-id="男足 U16/1-8排位赛 广东vs贵州" tvg-name="全国青少年三大球运动会 男足 U16/1-8排位赛 广东vs贵州 2026全国青少年三大球运动会男足U16/1-8排位赛全场回放：广东6:0贵州（赛场原声） 18:55" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" group-title="体育-昨天",全国青少年三大球运动会 男足 U16/1-8排位赛 广东vs贵州 2026全国青少年三大球运动会男足U16/1-8排位赛全场回放：广东6:0贵州（赛场原声） 18:55
 ${replace}/970447837
@@ -469,174 +475,88 @@ ${replace}/970455479
 ${replace}/970455961
 #EXTINF:-1 tvg-id="安特克拉VS比利亚雷亚尔" tvg-name="国王杯 安特克拉VS比利亚雷亚尔 全场回放（张天翼） 03:45" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCILTS5IV.png" group-title="体育-今天",国王杯 安特克拉VS比利亚雷亚尔 全场回放（张天翼） 03:45
 ${replace}/970456041
-#EXTINF:-1 tvg-id="骑士VS马刺" tvg-name="NBA 骑士VS马刺 庄宁宇 刘炜 陈正昊 08:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 骑士VS马刺 庄宁宇 刘炜 陈正昊 08:30
-${replace}/970287088
-#EXTINF:-1 tvg-id="骑士VS马刺" tvg-name="NBA 骑士VS马刺 王晓晨 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 骑士VS马刺 王晓晨 08:55
-${replace}/970287112
-#EXTINF:-1 tvg-id="骑士VS马刺" tvg-name="NBA 骑士VS马刺 英文原声 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 骑士VS马刺 英文原声 08:55
-${replace}/970287134
-#EXTINF:-1 tvg-id="骑士VS马刺" tvg-name="NBA 骑士VS马刺 智能字幕 08:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 骑士VS马刺 智能字幕 08:30
-${replace}/970354268
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 张靖松 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 张靖松 09:00
-${replace}/970429777
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 3号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 3号桌 09:00
-${replace}/970429364
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 1号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 1号桌 09:00
-${replace}/970429326
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 2号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 2号桌 09:00
-${replace}/970429344
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 4号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 4号桌 09:00
-${replace}/970429421
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 5号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 5号桌 09:00
-${replace}/970429445
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 6号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 6号桌 09:00
-${replace}/970429463
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 7号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 7号桌 09:00
-${replace}/970429506
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 8号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 8号桌 09:00
-${replace}/970429524
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 9号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 9号桌 09:00
-${replace}/970429532
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 10号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 10号桌 09:00
-${replace}/970429590
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 12号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 12号桌 09:00
-${replace}/970429638
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 11号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 11号桌 09:00
-${replace}/970429613
-#EXTINF:-1 tvg-id="覃予萱率北京出战 温瑞博领衔河南夺首胜" tvg-name="全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 16号桌 11:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 覃予萱率北京出战 温瑞博领衔河南夺首胜 16号桌 11:30
-${replace}/970429761
-#EXTINF:-1 tvg-id="开拓者VS掘金" tvg-name="NBA 开拓者VS掘金 孙博 丁彦雨航 周鹏 11:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 开拓者VS掘金 孙博 丁彦雨航 周鹏 11:30
-${replace}/970287320
-#EXTINF:-1 tvg-id="开拓者VS掘金" tvg-name="NBA 开拓者VS掘金 邢晨 11:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 开拓者VS掘金 邢晨 11:55
-${replace}/970287379
-#EXTINF:-1 tvg-id="开拓者VS掘金" tvg-name="NBA 开拓者VS掘金 英文原声 11:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 开拓者VS掘金 英文原声 11:55
-${replace}/970287415
-#EXTINF:-1 tvg-id="精彩回顾：安德列娃 vs 高芙" tvg-name="美国网球公开赛 精彩回顾：安德列娃 vs 高芙 安德列娃 vs 高芙 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：安德列娃 vs 高芙 安德列娃 vs 高芙 12:00
-${replace}/970292450
-#EXTINF:-1 tvg-id="精彩回顾：安德列娃 vs 高芙" tvg-name="美国网球公开赛 精彩回顾：安德列娃 vs 高芙 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：安德列娃 vs 高芙 赛场原声 12:00
-${replace}/970292466
-#EXTINF:-1 tvg-id="精彩回顾：兹维列夫 vs 范德尚舒普" tvg-name="美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 兹维列夫 vs 范德尚舒普 17:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 兹维列夫 vs 范德尚舒普 17:00
-${replace}/970292491
-#EXTINF:-1 tvg-id="精彩回顾：兹维列夫 vs 范德尚舒普" tvg-name="美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 赛场原声 17:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 赛场原声 17:00
-${replace}/970292511
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 赵曦 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 赵曦 17:00
-${replace}/970430630
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 1号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 1号桌 17:00
-${replace}/970429863
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 2号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 2号桌 17:00
-${replace}/970430085
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 3号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 3号桌 17:00
-${replace}/970430116
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 4号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 4号桌 17:00
-${replace}/970430146
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 5号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 5号桌 17:00
-${replace}/970430162
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 6号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 6号桌 17:00
-${replace}/970430179
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 7号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 7号桌 17:00
-${replace}/970430234
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 8号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 8号桌 17:00
-${replace}/970430271
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 9号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 9号桌 17:00
-${replace}/970430321
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 10号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 10号桌 17:00
-${replace}/970430375
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 11号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 11号桌 17:00
-${replace}/970430397
-#EXTINF:-1 tvg-id="一日双赛！温瑞博领衔河南男队再登场" tvg-name="全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 12号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-今天",全国乒乓球锦标赛 一日双赛！温瑞博领衔河南男队再登场 12号桌 17:00
-${replace}/970430443
-#EXTINF:-1 tvg-id="斯佳辉PK利索夫斯基 韦克林出战" tvg-name="斯诺克 斯佳辉PK利索夫斯基 韦克林出战 1号桌 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯佳辉PK利索夫斯基 韦克林出战 1号桌 18:00
-${replace}/970314838
-#EXTINF:-1 tvg-id="斯佳辉PK利索夫斯基 韦克林出战" tvg-name="斯诺克 斯佳辉PK利索夫斯基 韦克林出战 2号桌 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯佳辉PK利索夫斯基 韦克林出战 2号桌 18:00
-${replace}/970314878
-#EXTINF:-1 tvg-id="斯佳辉PK利索夫斯基 韦克林出战" tvg-name="斯诺克 斯佳辉PK利索夫斯基 韦克林出战 AI智慧观赛 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯佳辉PK利索夫斯基 韦克林出战 AI智慧观赛 18:00
-${replace}/970314884
-#EXTINF:-1 tvg-id="挪威斯塔万格站 25分钟版" tvg-name="速度滑冰世界杯 挪威斯塔万格站 25分钟版 解说 19:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png" group-title="体育-今天",速度滑冰世界杯 挪威斯塔万格站 25分钟版 解说 19:00
-${replace}/970442340
-#EXTINF:-1 tvg-id="广东奥普特VS武汉盛帆黄鹤" tvg-name="WCBA 广东奥普特VS武汉盛帆黄鹤 赛场原声 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 广东奥普特VS武汉盛帆黄鹤 赛场原声 19:20
-${replace}/970205710
-#EXTINF:-1 tvg-id="大连文体旅VS江苏南钢" tvg-name="WCBA 大连文体旅VS江苏南钢 解说 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 大连文体旅VS江苏南钢 解说 19:20
-${replace}/970206057
-#EXTINF:-1 tvg-id="大连文体旅VS江苏南钢" tvg-name="WCBA 大连文体旅VS江苏南钢 赛场原声 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 大连文体旅VS江苏南钢 赛场原声 19:20
-${replace}/970206077
-#EXTINF:-1 tvg-id="厦门银行VS广西中桂金海" tvg-name="WCBA 厦门银行VS广西中桂金海 解说 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 厦门银行VS广西中桂金海 解说 19:20
-${replace}/970206028
-#EXTINF:-1 tvg-id="厦门银行VS广西中桂金海" tvg-name="WCBA 厦门银行VS广西中桂金海 赛场原声 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 厦门银行VS广西中桂金海 赛场原声 19:20
-${replace}/970206036
-#EXTINF:-1 tvg-id="石家庄英励VS四川远达美乐" tvg-name="WCBA 石家庄英励VS四川远达美乐 解说 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 石家庄英励VS四川远达美乐 解说 19:20
-${replace}/970205757
-#EXTINF:-1 tvg-id="石家庄英励VS四川远达美乐" tvg-name="WCBA 石家庄英励VS四川远达美乐 赛场原声 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 石家庄英励VS四川远达美乐 赛场原声 19:20
-${replace}/970205768
-#EXTINF:-1 tvg-id="苍南VS临海" tvg-name="浙BA 苍南VS临海 赛场原声 19:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png" group-title="体育-今天",浙BA 苍南VS临海 赛场原声 19:30
-${replace}/970413700
-#EXTINF:-1 tvg-id="杭州VS宁波" tvg-name="浙BA 杭州VS宁波 赛场原声 19:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png" group-title="体育-今天",浙BA 杭州VS宁波 赛场原声 19:30
-${replace}/970413710
-#EXTINF:-1 tvg-id="永康VS金华" tvg-name="浙BA 永康VS金华 赛场原声 19:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png" group-title="体育-今天",浙BA 永康VS金华 赛场原声 19:30
-${replace}/970413716
-#EXTINF:-1 tvg-id="广州智都集团VS四川锦城" tvg-name="CBA 广州智都集团VS四川锦城 刘圳展 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 广州智都集团VS四川锦城 刘圳展 19:20
-${replace}/970316010
-#EXTINF:-1 tvg-id="广州智都集团VS四川锦城" tvg-name="CBA 广州智都集团VS四川锦城 广州主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 广州智都集团VS四川锦城 广州主队 19:25
-${replace}/970315964
-#EXTINF:-1 tvg-id="广州智都集团VS四川锦城" tvg-name="CBA 广州智都集团VS四川锦城 四川主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 广州智都集团VS四川锦城 四川主队 19:25
-${replace}/970315940
-#EXTINF:-1 tvg-id="广州智都集团VS四川锦城" tvg-name="CBA 广州智都集团VS四川锦城 赛场原声 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 广州智都集团VS四川锦城 赛场原声 19:25
-${replace}/970315916
-#EXTINF:-1 tvg-id="辽宁本钢VS北京首钢" tvg-name="CBA 辽宁本钢VS北京首钢 连睿 巩晓彬 杨鸣 18:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 辽宁本钢VS北京首钢 连睿 巩晓彬 杨鸣 18:45
-${replace}/970316149
-#EXTINF:-1 tvg-id="辽宁本钢VS北京首钢" tvg-name="CBA 辽宁本钢VS北京首钢 辽宁主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 辽宁本钢VS北京首钢 辽宁主队 19:25
-${replace}/970316117
-#EXTINF:-1 tvg-id="辽宁本钢VS北京首钢" tvg-name="CBA 辽宁本钢VS北京首钢 北京主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 辽宁本钢VS北京首钢 北京主队 19:25
-${replace}/970316093
-#EXTINF:-1 tvg-id="辽宁本钢VS北京首钢" tvg-name="CBA 辽宁本钢VS北京首钢 赛场原声 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 辽宁本钢VS北京首钢 赛场原声 19:25
-${replace}/970316048
-#EXTINF:-1 tvg-id="辽宁本钢VS北京首钢" tvg-name="CBA 辽宁本钢VS北京首钢 杨鸣专属视角 18:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 辽宁本钢VS北京首钢 杨鸣专属视角 18:45
-${replace}/970457224
-#EXTINF:-1 tvg-id="南京同曦宙光VS长白山恩都里" tvg-name="CBA 南京同曦宙光VS长白山恩都里 邵化谦 丁彦雨航 季孟年 18:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 南京同曦宙光VS长白山恩都里 邵化谦 丁彦雨航 季孟年 18:45
-${replace}/970316242
-#EXTINF:-1 tvg-id="南京同曦宙光VS长白山恩都里" tvg-name="CBA 南京同曦宙光VS长白山恩都里 南京主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 南京同曦宙光VS长白山恩都里 南京主队 19:25
-${replace}/970316209
-#EXTINF:-1 tvg-id="南京同曦宙光VS长白山恩都里" tvg-name="CBA 南京同曦宙光VS长白山恩都里 吉林主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 南京同曦宙光VS长白山恩都里 吉林主队 19:25
-${replace}/970316196
-#EXTINF:-1 tvg-id="南京同曦宙光VS长白山恩都里" tvg-name="CBA 南京同曦宙光VS长白山恩都里 赛场原声 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 南京同曦宙光VS长白山恩都里 赛场原声 19:25
-${replace}/970316174
-#EXTINF:-1 tvg-id="上海久事VS宁波町渥" tvg-name="CBA 上海久事VS宁波町渥 蔡凯臣 王润陶 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 上海久事VS宁波町渥 蔡凯臣 王润陶 19:20
-${replace}/970316345
-#EXTINF:-1 tvg-id="上海久事VS宁波町渥" tvg-name="CBA 上海久事VS宁波町渥 上海主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 上海久事VS宁波町渥 上海主队 19:25
-${replace}/970316295
-#EXTINF:-1 tvg-id="上海久事VS宁波町渥" tvg-name="CBA 上海久事VS宁波町渥 宁波主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 上海久事VS宁波町渥 宁波主队 19:25
-${replace}/970316275
-#EXTINF:-1 tvg-id="上海久事VS宁波町渥" tvg-name="CBA 上海久事VS宁波町渥 赛场原声 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 上海久事VS宁波町渥 赛场原声 19:25
-${replace}/970316259
-#EXTINF:-1 tvg-id="山西汾酒VS天津先行者" tvg-name="CBA 山西汾酒VS天津先行者 石楷文 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 山西汾酒VS天津先行者 石楷文 19:20
-${replace}/970316433
-#EXTINF:-1 tvg-id="山西汾酒VS天津先行者" tvg-name="CBA 山西汾酒VS天津先行者 山西主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 山西汾酒VS天津先行者 山西主队 19:25
-${replace}/970316388
-#EXTINF:-1 tvg-id="山西汾酒VS天津先行者" tvg-name="CBA 山西汾酒VS天津先行者 天津主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 山西汾酒VS天津先行者 天津主队 19:25
-${replace}/970316373
-#EXTINF:-1 tvg-id="山西汾酒VS天津先行者" tvg-name="CBA 山西汾酒VS天津先行者 赛场原声 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 山西汾酒VS天津先行者 赛场原声 19:25
-${replace}/970316353
-#EXTINF:-1 tvg-id="江苏肯帝亚VS浙江浙商证券" tvg-name="CBA 江苏肯帝亚VS浙江浙商证券 孙博 周鹏 19:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 江苏肯帝亚VS浙江浙商证券 孙博 周鹏 19:00
-${replace}/970457172
-#EXTINF:-1 tvg-id="江苏肯帝亚VS浙江浙商证券" tvg-name="CBA 江苏肯帝亚VS浙江浙商证券 江苏主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 江苏肯帝亚VS浙江浙商证券 江苏主队 19:25
-${replace}/970316490
-#EXTINF:-1 tvg-id="江苏肯帝亚VS浙江浙商证券" tvg-name="CBA 江苏肯帝亚VS浙江浙商证券 浙证主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 江苏肯帝亚VS浙江浙商证券 浙证主队 19:25
-${replace}/970316468
-#EXTINF:-1 tvg-id="江苏肯帝亚VS浙江浙商证券" tvg-name="CBA 江苏肯帝亚VS浙江浙商证券 赛场原声 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 江苏肯帝亚VS浙江浙商证券 赛场原声 19:25
-${replace}/970316459
-#EXTINF:-1 tvg-id="新疆天山VS河南豫光金铅" tvg-name="WCBA 新疆天山VS河南豫光金铅 解说 19:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 新疆天山VS河南豫光金铅 解说 19:50
-${replace}/970205796
-#EXTINF:-1 tvg-id="新疆天山VS河南豫光金铅" tvg-name="WCBA 新疆天山VS河南豫光金铅 赛场原声 19:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 新疆天山VS河南豫光金铅 赛场原声 19:50
-${replace}/970205809
-#EXTINF:-1 tvg-id="吴宜泽迎战袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 1号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 1号桌 21:00
-${replace}/970315053
-#EXTINF:-1 tvg-id="吴宜泽迎战袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 2号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 2号桌 21:00
-${replace}/970315082
-#EXTINF:-1 tvg-id="吴宜泽迎战袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 3号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 3号桌 21:00
-${replace}/970315095
-#EXTINF:-1 tvg-id="吴宜泽迎战袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 4号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 4号桌 21:00
-${replace}/970315133
-#EXTINF:-1 tvg-id="吴宜泽迎战袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 AI智慧观赛 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽迎战袁思俊 常冰玉PK张安达 AI智慧观赛 21:00
+#EXTINF:-1 tvg-id="骑士VS马刺" tvg-name="NBA 骑士VS马刺 全场回放（庄宁宇、刘炜、陈正昊、魏欣怡） 08:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 骑士VS马刺 全场回放（庄宁宇、刘炜、陈正昊、魏欣怡） 08:30
+${replace}/970462188
+#EXTINF:-1 tvg-id="骑士VS马刺" tvg-name="NBA 骑士VS马刺 全场回放（王晓晨） 08:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 骑士VS马刺 全场回放（王晓晨） 08:30
+${replace}/970462213
+#EXTINF:-1 tvg-id="骑士VS马刺" tvg-name="NBA 骑士VS马刺 全场回放（英文原声） 08:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 骑士VS马刺 全场回放（英文原声） 08:30
+${replace}/970462060
+#EXTINF:-1 tvg-id="骑士VS马刺" tvg-name="NBA 骑士VS马刺 全场回放（AI字幕） 08:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 骑士VS马刺 全场回放（AI字幕） 08:30
+${replace}/970462207
+#EXTINF:-1 tvg-id="开拓者VS掘金" tvg-name="NBA 开拓者VS掘金 全场回放（孙博、丁彦雨航、周鹏、秋童） 11:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 开拓者VS掘金 全场回放（孙博、丁彦雨航、周鹏、秋童） 11:55
+${replace}/970468191
+#EXTINF:-1 tvg-id="开拓者VS掘金" tvg-name="NBA 开拓者VS掘金 全场回放（邢晨） 11:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 开拓者VS掘金 全场回放（邢晨） 11:55
+${replace}/970468531
+#EXTINF:-1 tvg-id="开拓者VS掘金" tvg-name="NBA 开拓者VS掘金 全场回放（英文原声） 11:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 开拓者VS掘金 全场回放（英文原声） 11:55
+${replace}/970468812
+#EXTINF:-1 tvg-id="精彩回顾：安德列娃 vs 高芙" tvg-name="美国网球公开赛 精彩回顾：安德列娃 vs 高芙 【回放】米拉·安德列娃1-2高芙 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：安德列娃 vs 高芙 【回放】米拉·安德列娃1-2高芙 12:00
+${replace}/967467890
+#EXTINF:-1 tvg-id="精彩回顾：兹维列夫 vs 范德尚舒普" tvg-name="美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 【回放】兹维列夫3-0范德尚舒普（单文强） 17:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 【回放】兹维列夫3-0范德尚舒普（单文强） 17:00
+${replace}/967472021
+#EXTINF:-1 tvg-id="斯佳辉4-3利索夫斯基 韦克林出局" tvg-name="斯诺克 斯佳辉4-3利索夫斯基 韦克林出局 26/27赛季斯诺克苏格兰公开赛第2轮回放：杰克·利索夫斯基3-4斯佳辉（乔迁） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯佳辉4-3利索夫斯基 韦克林出局 26/27赛季斯诺克苏格兰公开赛第2轮回放：杰克·利索夫斯基3-4斯佳辉（乔迁） 18:00
+${replace}/970473801
+#EXTINF:-1 tvg-id="斯佳辉4-3利索夫斯基 韦克林出局" tvg-name="斯诺克 斯佳辉4-3利索夫斯基 韦克林出局 26/27赛季斯诺克苏格兰公开赛第2轮回放：杰克·利索夫斯基3-4斯佳辉（赛场原声） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯佳辉4-3利索夫斯基 韦克林出局 26/27赛季斯诺克苏格兰公开赛第2轮回放：杰克·利索夫斯基3-4斯佳辉（赛场原声） 18:00
+${replace}/970474526
+#EXTINF:-1 tvg-id="斯佳辉4-3利索夫斯基 韦克林出局" tvg-name="斯诺克 斯佳辉4-3利索夫斯基 韦克林出局 26/27赛季斯诺克苏格兰公开赛第2轮回放：克里斯·韦克林3-4汤姆·福德（AI观赛） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯佳辉4-3利索夫斯基 韦克林出局 26/27赛季斯诺克苏格兰公开赛第2轮回放：克里斯·韦克林3-4汤姆·福德（AI观赛） 18:00
+${replace}/970475877
+#EXTINF:-1 tvg-id="斯佳辉4-3利索夫斯基 韦克林出局" tvg-name="斯诺克 斯佳辉4-3利索夫斯基 韦克林出局 26/27赛季斯诺克苏格兰公开赛第2轮回放：克里斯·韦克林3-4汤姆·福德（赛场原声） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯佳辉4-3利索夫斯基 韦克林出局 26/27赛季斯诺克苏格兰公开赛第2轮回放：克里斯·韦克林3-4汤姆·福德（赛场原声） 18:00
+${replace}/970475882
+#EXTINF:-1 tvg-id="NBA精彩重播：马刺vs骑士" tvg-name="NBA经典赛事 NBA精彩重播：马刺vs骑士 全场回放（庄宁宇、刘炜、陈正昊、魏欣怡） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png" group-title="体育-今天",NBA经典赛事 NBA精彩重播：马刺vs骑士 全场回放（庄宁宇、刘炜、陈正昊、魏欣怡） 18:00
+${replace}/970462188
+#EXTINF:-1 tvg-id="石家庄英励VS四川远达美乐" tvg-name="WCBA 石家庄英励VS四川远达美乐 全场回放 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-今天",WCBA 石家庄英励VS四川远达美乐 全场回放 19:20
+${replace}/970477374
+#EXTINF:-1 tvg-id="广州智都集团VS四川锦城" tvg-name="CBA 广州智都集团VS四川锦城 全场回放（刘圳展） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 广州智都集团VS四川锦城 全场回放（刘圳展） 19:25
+${replace}/970476473
+#EXTINF:-1 tvg-id="广州智都集团VS四川锦城" tvg-name="CBA 广州智都集团VS四川锦城 全场回放（张泽欣） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 广州智都集团VS四川锦城 全场回放（张泽欣） 19:25
+${replace}/970476527
+#EXTINF:-1 tvg-id="广州智都集团VS四川锦城" tvg-name="CBA 广州智都集团VS四川锦城 全场回放（字诚） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 广州智都集团VS四川锦城 全场回放（字诚） 19:25
+${replace}/970476514
+#EXTINF:-1 tvg-id="辽宁本钢VS北京首钢" tvg-name="CBA 辽宁本钢VS北京首钢 全场回放（连睿、巩晓彬、杨鸣、佳依） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 辽宁本钢VS北京首钢 全场回放（连睿、巩晓彬、杨鸣、佳依） 19:25
+${replace}/970476602
+#EXTINF:-1 tvg-id="辽宁本钢VS北京首钢" tvg-name="CBA 辽宁本钢VS北京首钢 全场回放（哈秋） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 辽宁本钢VS北京首钢 全场回放（哈秋） 19:25
+${replace}/970476355
+#EXTINF:-1 tvg-id="辽宁本钢VS北京首钢" tvg-name="CBA 辽宁本钢VS北京首钢 全场回放（刘芳宇） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 辽宁本钢VS北京首钢 全场回放（刘芳宇） 19:25
+${replace}/970476327
+#EXTINF:-1 tvg-id="南京同曦宙光VS长白山恩都里" tvg-name="CBA 南京同曦宙光VS长白山恩都里 全场回放（邵化谦、丁彦雨航、季孟年、拜月宁） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 南京同曦宙光VS长白山恩都里 全场回放（邵化谦、丁彦雨航、季孟年、拜月宁） 19:25
+${replace}/970476311
+#EXTINF:-1 tvg-id="南京同曦宙光VS长白山恩都里" tvg-name="CBA 南京同曦宙光VS长白山恩都里 全场回放（王港） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 南京同曦宙光VS长白山恩都里 全场回放（王港） 19:25
+${replace}/970476341
+#EXTINF:-1 tvg-id="南京同曦宙光VS长白山恩都里" tvg-name="CBA 南京同曦宙光VS长白山恩都里 全场回放（房峰浩） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 南京同曦宙光VS长白山恩都里 全场回放（房峰浩） 19:25
+${replace}/970476270
+#EXTINF:-1 tvg-id="上海久事VS宁波町渥" tvg-name="CBA 上海久事VS宁波町渥 全场回放（蔡凯臣、王润陶） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 上海久事VS宁波町渥 全场回放（蔡凯臣、王润陶） 19:25
+${replace}/970476246
+#EXTINF:-1 tvg-id="上海久事VS宁波町渥" tvg-name="CBA 上海久事VS宁波町渥 全场回放（陈渤胄） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 上海久事VS宁波町渥 全场回放（陈渤胄） 19:25
+${replace}/970476520
+#EXTINF:-1 tvg-id="上海久事VS宁波町渥" tvg-name="CBA 上海久事VS宁波町渥 全场回放（林国雄） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 上海久事VS宁波町渥 全场回放（林国雄） 19:25
+${replace}/970476547
+#EXTINF:-1 tvg-id="上海久事VS宁波町渥" tvg-name="CBA 上海久事VS宁波町渥 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 上海久事VS宁波町渥 全场回放（赛场原声） 19:25
+${replace}/970476335
+#EXTINF:-1 tvg-id="山西汾酒VS天津先行者" tvg-name="CBA 山西汾酒VS天津先行者 全场回放（石楷文） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 山西汾酒VS天津先行者 全场回放（石楷文） 19:25
+${replace}/970476346
+#EXTINF:-1 tvg-id="山西汾酒VS天津先行者" tvg-name="CBA 山西汾酒VS天津先行者 全场回放（侯向锋） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 山西汾酒VS天津先行者 全场回放（侯向锋） 19:25
+${replace}/970476387
+#EXTINF:-1 tvg-id="山西汾酒VS天津先行者" tvg-name="CBA 山西汾酒VS天津先行者 全场回放（荣浩达） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 山西汾酒VS天津先行者 全场回放（荣浩达） 19:25
+${replace}/970476383
+#EXTINF:-1 tvg-id="山西汾酒VS天津先行者" tvg-name="CBA 山西汾酒VS天津先行者 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 山西汾酒VS天津先行者 全场回放（赛场原声） 19:25
+${replace}/970476491
+#EXTINF:-1 tvg-id="江苏肯帝亚VS浙江浙商证券" tvg-name="CBA 江苏肯帝亚VS浙江浙商证券 全场回放（孙博、周鹏） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 江苏肯帝亚VS浙江浙商证券 全场回放（孙博、周鹏） 19:25
+${replace}/970476006
+#EXTINF:-1 tvg-id="江苏肯帝亚VS浙江浙商证券" tvg-name="CBA 江苏肯帝亚VS浙江浙商证券 全场回放（洪超） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 江苏肯帝亚VS浙江浙商证券 全场回放（洪超） 19:25
+${replace}/970475993
+#EXTINF:-1 tvg-id="江苏肯帝亚VS浙江浙商证券" tvg-name="CBA 江苏肯帝亚VS浙江浙商证券 全场回放（郭知昊） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-今天",CBA 江苏肯帝亚VS浙江浙商证券 全场回放（郭知昊） 19:25
+${replace}/970476066
+#EXTINF:-1 tvg-id="吴宜泽4-1袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 解说：杨江浩 22:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 解说：杨江浩 22:00
+${replace}/970463872
+#EXTINF:-1 tvg-id="吴宜泽4-1袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 AI智慧观赛 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 AI智慧观赛 21:00
 ${replace}/970315143
+#EXTINF:-1 tvg-id="吴宜泽4-1袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 1号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 1号桌 21:00
+${replace}/970315053
+#EXTINF:-1 tvg-id="吴宜泽4-1袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 2号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 2号桌 21:00
+${replace}/970315082
+#EXTINF:-1 tvg-id="吴宜泽4-1袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 3号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 3号桌 21:00
+${replace}/970315095
+#EXTINF:-1 tvg-id="吴宜泽4-1袁思俊 常冰玉PK张安达" tvg-name="斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 4号桌 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 吴宜泽4-1袁思俊 常冰玉PK张安达 4号桌 21:00
+${replace}/970315133
 #EXTINF:-1 tvg-id="吉罗纳VS阿拉维斯" tvg-name="国王杯 吉罗纳VS阿拉维斯 李霄 01:45" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCILTS5IV.png" group-title="体育-明天",国王杯 吉罗纳VS阿拉维斯 李霄 01:45
 ${replace}/970291098
 #EXTINF:-1 tvg-id="吉罗纳VS阿拉维斯" tvg-name="国王杯 吉罗纳VS阿拉维斯 赛场原声 01:45" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCILTS5IV.png" group-title="体育-明天",国王杯 吉罗纳VS阿拉维斯 赛场原声 01:45
@@ -649,6 +569,8 @@ ${replace}/970290989
 ${replace}/970291363
 #EXTINF:-1 tvg-id="卡斯特利翁VS阿尔瓦塞特" tvg-name="国王杯 卡斯特利翁VS阿尔瓦塞特 赛场原声 01:45" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCILTS5IV.png" group-title="体育-明天",国王杯 卡斯特利翁VS阿尔瓦塞特 赛场原声 01:45
 ${replace}/970291391
+#EXTINF:-1 tvg-id="赵心童周跃龙出战 雷佩凡PK威廉姆斯" tvg-name="斯诺克 赵心童周跃龙出战 雷佩凡PK威廉姆斯 解说：朱峰立 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-明天",斯诺克 赵心童周跃龙出战 雷佩凡PK威廉姆斯 解说：朱峰立 03:00
+${replace}/970463950
 #EXTINF:-1 tvg-id="赵心童周跃龙出战 雷佩凡PK威廉姆斯" tvg-name="斯诺克 赵心童周跃龙出战 雷佩凡PK威廉姆斯 1号桌 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-明天",斯诺克 赵心童周跃龙出战 雷佩凡PK威廉姆斯 1号桌 03:00
 ${replace}/970315188
 #EXTINF:-1 tvg-id="赵心童周跃龙出战 雷佩凡PK威廉姆斯" tvg-name="斯诺克 赵心童周跃龙出战 雷佩凡PK威廉姆斯 2号桌 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-明天",斯诺克 赵心童周跃龙出战 雷佩凡PK威廉姆斯 2号桌 03:00
@@ -681,6 +603,8 @@ ${replace}/970287196
 ${replace}/970287021
 #EXTINF:-1 tvg-id="阿罗萨VS马德里竞技" tvg-name="国王杯 阿罗萨VS马德里竞技 赛场原声 03:45" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCILTS5IV.png" group-title="体育-明天",国王杯 阿罗萨VS马德里竞技 赛场原声 03:45
 ${replace}/970287067
+#EXTINF:-1 tvg-id="高尔夫尊中国公开赛Day1" tvg-name="高尔夫尊中国公开赛 高尔夫尊中国公开赛Day1 清流播出 07:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/14/100000001613106111f3.png" group-title="体育-明天",高尔夫尊中国公开赛 高尔夫尊中国公开赛Day1 清流播出 07:30
+${replace}/970402976
 #EXTINF:-1 tvg-id="黄蜂VS快船" tvg-name="NBA 黄蜂VS快船 贾磊 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-明天",NBA 黄蜂VS快船 贾磊 07:55
 ${replace}/970289233
 #EXTINF:-1 tvg-id="黄蜂VS快船" tvg-name="NBA 黄蜂VS快船 英文原声 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-明天",NBA 黄蜂VS快船 英文原声 07:55
@@ -705,6 +629,8 @@ ${replace}/970289113
 ${replace}/970289038
 #EXTINF:-1 tvg-id="undefined" tvg-name="咪咕体育日报 undefined 咪咕体育日报 第274期 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/10/7/100000001233106a7b6e.png" group-title="体育-明天",咪咕体育日报 undefined 咪咕体育日报 第274期 08:00
 ${replace}/969918451
+#EXTINF:-1 tvg-id="中国上海站 2" tvg-name="短道速滑世界巡回赛 中国上海站 2 解说 08:03" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png" group-title="体育-明天",短道速滑世界巡回赛 中国上海站 2 解说 08:03
+${replace}/970470509
 #EXTINF:-1 tvg-id="篮网VS独行侠" tvg-name="NBA 篮网VS独行侠 周赫 08:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-明天",NBA 篮网VS独行侠 周赫 08:25
 ${replace}/970289805
 #EXTINF:-1 tvg-id="篮网VS独行侠" tvg-name="NBA 篮网VS独行侠 英文原声 08:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-明天",NBA 篮网VS独行侠 英文原声 08:25
@@ -731,39 +657,39 @@ ${replace}/970287754
 ${replace}/970287970
 #EXTINF:-1 tvg-id="公牛VS爵士" tvg-name="NBA 公牛VS爵士 英文原声 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-明天",NBA 公牛VS爵士 英文原声 08:55
 ${replace}/970287962
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 张靖松 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 张靖松 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 张靖松 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 张靖松 09:00
 ${replace}/970429814
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 1号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 1号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 1号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 1号桌 09:00
 ${replace}/970429293
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 2号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 2号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 2号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 2号桌 09:00
 ${replace}/970429334
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 3号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 3号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 3号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 3号桌 09:00
 ${replace}/970429356
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 4号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 4号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 4号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 4号桌 09:00
 ${replace}/970429397
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 5号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 5号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 5号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 5号桌 09:00
 ${replace}/970429437
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 6号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 6号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 6号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 6号桌 09:00
 ${replace}/970429453
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 7号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 7号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 7号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 7号桌 09:00
 ${replace}/970429501
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 8号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 8号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 8号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 8号桌 09:00
 ${replace}/970429526
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 9号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 9号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 9号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 9号桌 09:00
 ${replace}/970429539
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 10号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 10号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 10号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 10号桌 09:00
 ${replace}/970429578
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 11号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 11号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 11号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 11号桌 09:00
 ${replace}/970429601
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 12号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 12号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 12号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 12号桌 09:00
 ${replace}/970429630
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 13号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 13号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 13号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 13号桌 09:00
 ${replace}/970429687
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 14号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 14号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 14号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 14号桌 09:00
 ${replace}/970429721
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 15号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 15号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 15号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 15号桌 09:00
 ${replace}/970429743
-#EXTINF:-1 tvg-id="男女团小组赛第3轮、男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 16号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女团小组赛第3轮、男女单资格赛第2轮 16号桌 09:00
+#EXTINF:-1 tvg-id="覃予萱领衔北京出战 温瑞博率队冲三连胜" tvg-name="全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 16号桌 09:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 覃予萱领衔北京出战 温瑞博率队冲三连胜 16号桌 09:00
 ${replace}/970429768
 #EXTINF:-1 tvg-id="火箭VS雄鹿" tvg-name="NBA 火箭VS雄鹿 连睿 巩晓彬 周鹏 09:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-明天",NBA 火箭VS雄鹿 连睿 巩晓彬 周鹏 09:00
 ${replace}/970287636
@@ -781,6 +707,8 @@ ${replace}/970287200
 ${replace}/970354250
 #EXTINF:-1 tvg-id="精彩回顾：孙心然 vs 克拉克" tvg-name="美国网球公开赛 精彩回顾：孙心然 vs 克拉克 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-明天",美国网球公开赛 精彩回顾：孙心然 vs 克拉克 赛场原声 12:00
 ${replace}/970292519
+#EXTINF:-1 tvg-id="挪威斯塔万格站 1" tvg-name="速度滑冰世界杯 挪威斯塔万格站 1 解说 14:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png" group-title="体育-明天",速度滑冰世界杯 挪威斯塔万格站 1 解说 14:30
+${replace}/970470526
 #EXTINF:-1 tvg-id="淘汰赛阶段抽签仪式" tvg-name="亚冠二级 淘汰赛阶段抽签仪式 涂远 14:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/9/11/100000001227106e764f.png" group-title="体育-明天",亚冠二级 淘汰赛阶段抽签仪式 涂远 14:55
 ${replace}/970287726
 #EXTINF:-1 tvg-id="淘汰赛阶段抽签仪式" tvg-name="亚冠二级 淘汰赛阶段抽签仪式 赛场原声 14:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/9/11/100000001227106e764f.png" group-title="体育-明天",亚冠二级 淘汰赛阶段抽签仪式 赛场原声 14:55
@@ -795,40 +723,42 @@ ${replace}/970410161
 ${replace}/970292414
 #EXTINF:-1 tvg-id="精彩回顾：孙心然 vs 普什卡列娃" tvg-name="美国网球公开赛 精彩回顾：孙心然 vs 普什卡列娃 赛场原声 17:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-明天",美国网球公开赛 精彩回顾：孙心然 vs 普什卡列娃 赛场原声 17:00
 ${replace}/970292448
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 肖扬 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 肖扬 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 肖扬 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 肖扬 17:00
 ${replace}/970430749
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 1号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 1号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 1号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 1号桌 17:00
 ${replace}/970429917
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 2号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 2号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 2号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 2号桌 17:00
 ${replace}/970430189
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 3号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 3号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 3号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 3号桌 17:00
 ${replace}/970430237
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 4号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 4号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 4号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 4号桌 17:00
 ${replace}/970430278
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 5号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 5号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 5号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 5号桌 17:00
 ${replace}/970430325
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 6号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 6号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 6号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 6号桌 17:00
 ${replace}/970430377
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 7号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 7号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 7号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 7号桌 17:00
 ${replace}/970430401
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 8号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 8号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 8号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 8号桌 17:00
 ${replace}/970430428
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 9号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 9号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 9号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 9号桌 17:00
 ${replace}/970430480
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 10号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 10号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 10号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 10号桌 17:00
 ${replace}/970430520
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 11号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 11号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 11号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 11号桌 17:00
 ${replace}/970430543
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 12号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 12号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 12号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 12号桌 17:00
 ${replace}/970430593
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 13号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 13号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 13号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 13号桌 17:00
 ${replace}/970430632
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 14号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 14号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 14号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 14号桌 17:00
 ${replace}/970430647
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 15号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 15号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 15号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 15号桌 17:00
 ${replace}/970430687
-#EXTINF:-1 tvg-id="男女单资格赛第2轮" tvg-name="全国乒乓球锦标赛 男女单资格赛第2轮 16号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 男女单资格赛第2轮 16号桌 17:00
+#EXTINF:-1 tvg-id="全力冲晋级！周雨、梁俨苧男单登场" tvg-name="全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 16号桌 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png" group-title="体育-明天",全国乒乓球锦标赛 全力冲晋级！周雨、梁俨苧男单登场 16号桌 17:00
 ${replace}/970430700
+#EXTINF:-1 tvg-id="《篮色狂想》第九期" tvg-name="CBA 《篮色狂想》第九期 篮色狂想 17:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/10/29/77QSIPFP23ML.png" group-title="体育-明天",CBA 《篮色狂想》第九期 篮色狂想 17:00
+${replace}/970317266
 #EXTINF:-1 tvg-id="男足 U16/1-4名排位赛 江苏vs山东" tvg-name="全国青少年三大球运动会 男足 U16/1-4名排位赛 江苏vs山东 赛场原声 18:50" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" group-title="体育-明天",全国青少年三大球运动会 男足 U16/1-4名排位赛 江苏vs山东 赛场原声 18:50
 ${replace}/970286013
 #EXTINF:-1 tvg-id="男足 U16/5-8名排位赛 四川vs浙江" tvg-name="全国青少年三大球运动会 男足 U16/5-8名排位赛 四川vs浙江 赛场原声 18:50" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" group-title="体育-明天",全国青少年三大球运动会 男足 U16/5-8名排位赛 四川vs浙江 赛场原声 18:50
@@ -837,6 +767,8 @@ ${replace}/970286109
 ${replace}/970205828
 #EXTINF:-1 tvg-id="晋江众腾VS北京首钢" tvg-name="WCBA 晋江众腾VS北京首钢 赛场原声 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" group-title="体育-明天",WCBA 晋江众腾VS北京首钢 赛场原声 19:20
 ${replace}/970205869
+#EXTINF:-1 tvg-id="瑞安VS诸暨" tvg-name="浙BA 瑞安VS诸暨 赛场原声 19:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/09/02/77N92ACGBBVQ.png" group-title="体育-明天",浙BA 瑞安VS诸暨 赛场原声 19:30
+${replace}/970457863
 #EXTINF:-1 tvg-id="福建晋江文旅VS北京控股" tvg-name="CBA 福建晋江文旅VS北京控股 孙博 丁彦雨航 曾令旭 18:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-明天",CBA 福建晋江文旅VS北京控股 孙博 丁彦雨航 曾令旭 18:45
 ${replace}/970316889
 #EXTINF:-1 tvg-id="福建晋江文旅VS北京控股" tvg-name="CBA 福建晋江文旅VS北京控股 福建主队 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" group-title="体育-明天",CBA 福建晋江文旅VS北京控股 福建主队 19:25
