@@ -3594,13 +3594,7 @@
     <programme channel="江苏卫视" start="20261219002500 +0800" stop="20261219004100 +0800">
         <title lang="zh">晚间新闻</title>
     </programme>
-    <programme channel="江苏卫视" start="20261219004100 +0800" stop="20261219012300 +0800">
-        <title lang="zh">面具</title>
-    </programme>
-    <programme channel="江苏卫视" start="20261219012300 +0800" stop="20261219020300 +0800">
-        <title lang="zh">面具</title>
-    </programme>
-    <programme channel="江苏卫视" start="20261219020300 +0800" stop="20261219024300 +0800">
+    <programme channel="江苏卫视" start="20261219004100 +0800" stop="20261219024300 +0800">
         <title lang="zh">面具</title>
     </programme>
     <programme channel="江苏卫视" start="20261219024300 +0800" stop="20261219034500 +0800">
