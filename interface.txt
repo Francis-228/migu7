@@ -335,10 +335,10 @@ ${replace}/970725181
 ${replace}/970727709
 #EXTINF:-1 tvg-id="快船VS勇士" tvg-name="NBA 快船VS勇士 全场回放（王冠证、刘炜、陈正昊、魏欣怡） 11:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-昨天",NBA 快船VS勇士 全场回放（王冠证、刘炜、陈正昊、魏欣怡） 11:25
 ${replace}/970726436
-#EXTINF:-1 tvg-id="快船VS勇士" tvg-name="NBA 快船VS勇士 全场回放 11:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-昨天",NBA 快船VS勇士 全场回放 11:25
-${replace}/970727168
-#EXTINF:-1 tvg-id="快船VS勇士" tvg-name="NBA 快船VS勇士 全场回放 11:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-昨天",NBA 快船VS勇士 全场回放 11:25
+#EXTINF:-1 tvg-id="快船VS勇士" tvg-name="NBA 快船VS勇士 全场回放（英文原声） 11:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-昨天",NBA 快船VS勇士 全场回放（英文原声） 11:25
 ${replace}/970729975
+#EXTINF:-1 tvg-id="快船VS勇士" tvg-name="NBA 快船VS勇士 全场回放（智能字幕） 11:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-昨天",NBA 快船VS勇士 全场回放（智能字幕） 11:25
+${replace}/970727168
 #EXTINF:-1 tvg-id="女排前8 1/4交叉赛 辽宁vs江苏" tvg-name="全国青少年三大球运动会 女排前8 1/4交叉赛 辽宁vs江苏 2026全国青少年三大球运动会女排前8 1/4交叉赛全场回放：辽宁0-3江苏（赛场原声） 12:20" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" group-title="体育-昨天",全国青少年三大球运动会 女排前8 1/4交叉赛 辽宁vs江苏 2026全国青少年三大球运动会女排前8 1/4交叉赛全场回放：辽宁0-3江苏（赛场原声） 12:20
 ${replace}/970726250
 #EXTINF:-1 tvg-id="24-25赛季第24轮 辽粤大战" tvg-name="CBA经典赛事 24-25赛季第24轮 辽粤大战 全场回放：（王冠证、陈正昊、张兆旭、王羽希） 13:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" group-title="体育-昨天",CBA经典赛事 24-25赛季第24轮 辽粤大战 全场回放：（王冠证、陈正昊、张兆旭、王羽希） 13:00
