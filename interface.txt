@@ -485,32 +485,26 @@ ${replace}/970804905
 ${replace}/970804848
 #EXTINF:-1 tvg-id="埃弗顿VS桑德兰" tvg-name="英超 埃弗顿VS桑德兰 全场回放（郭灿亮） 22:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-昨天",英超 埃弗顿VS桑德兰 全场回放（郭灿亮） 22:45
 ${replace}/970804915
-#EXTINF:-1 tvg-id="赫尔城VS利物浦" tvg-name="英超 赫尔城VS利物浦 全场回放 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 赫尔城VS利物浦 全场回放 01:25
-${replace}/970808475
-#EXTINF:-1 tvg-id="赫尔城VS利物浦" tvg-name="英超 赫尔城VS利物浦 全场回放 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 赫尔城VS利物浦 全场回放 01:25
-${replace}/970808503
-#EXTINF:-1 tvg-id="奇才VS开拓者" tvg-name="NBA 奇才VS开拓者 邢晨 01:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 奇才VS开拓者 邢晨 01:55
-${replace}/970520226
-#EXTINF:-1 tvg-id="奇才VS开拓者" tvg-name="NBA 奇才VS开拓者 英文原声 01:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 奇才VS开拓者 英文原声 01:55
-${replace}/970520253
-#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 詹俊 张路 李子琪 03:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 詹俊 张路 李子琪 03:30
-${replace}/970691752
-#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 江忠德 03:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 江忠德 03:45
-${replace}/970691767
-#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 英文原声 03:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 英文原声 03:45
-${replace}/970691774
-#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 球星视角 03:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 球星视角 03:50
-${replace}/970732085
-#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 赛场原声 03:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 赛场原声 03:45
-${replace}/970691779
-#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 智能字幕 03:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 智能字幕 03:45
-${replace}/970691795
-#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 智能解说 03:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 智能解说 03:55
-${replace}/970732737
-#EXTINF:-1 tvg-id="老鹰VS黄蜂" tvg-name="NBA 老鹰VS黄蜂 金哲豪 04:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 老鹰VS黄蜂 金哲豪 04:25
-${replace}/970520500
-#EXTINF:-1 tvg-id="老鹰VS黄蜂" tvg-name="NBA 老鹰VS黄蜂 英文原声 04:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 老鹰VS黄蜂 英文原声 04:25
-${replace}/970520517
+#EXTINF:-1 tvg-id="赫尔城VS利物浦" tvg-name="英超 赫尔城VS利物浦 全场回放（苏东、徐阳、郭小仙儿） 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 赫尔城VS利物浦 全场回放（苏东、徐阳、郭小仙儿） 01:25
+${replace}/970808507
+#EXTINF:-1 tvg-id="赫尔城VS利物浦" tvg-name="英超 赫尔城VS利物浦 全场回放（陆毅隽、何辉） 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 赫尔城VS利物浦 全场回放（陆毅隽、何辉） 01:25
+${replace}/970809865
+#EXTINF:-1 tvg-id="奇才VS开拓者" tvg-name="NBA 奇才VS开拓者 全场回放（邢晨） 01:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 奇才VS开拓者 全场回放（邢晨） 01:55
+${replace}/970809682
+#EXTINF:-1 tvg-id="奇才VS开拓者" tvg-name="NBA 奇才VS开拓者 全场回放（英文原声） 01:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 奇才VS开拓者 全场回放（英文原声） 01:55
+${replace}/970809591
+#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 全场回放（詹俊、张路、李子琪） 03:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 全场回放（詹俊、张路、李子琪） 03:55
+${replace}/970811487
+#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 全场回放（江忠德） 03:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 全场回放（江忠德） 03:55
+${replace}/970811390
+#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 全场回放（AI智慧观赛） 03:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 全场回放（AI智慧观赛） 03:55
+${replace}/970811407
+#EXTINF:-1 tvg-id="纽卡斯尔联VS曼城" tvg-name="英超 纽卡斯尔联VS曼城 全场回放（智能解说） 03:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" group-title="体育-今天",英超 纽卡斯尔联VS曼城 全场回放（智能解说） 03:55
+${replace}/970811561
+#EXTINF:-1 tvg-id="老鹰VS黄蜂" tvg-name="NBA 老鹰VS黄蜂 全场回放（金哲豪） 04:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 老鹰VS黄蜂 全场回放（金哲豪） 04:25
+${replace}/970811967
+#EXTINF:-1 tvg-id="老鹰VS黄蜂" tvg-name="NBA 老鹰VS黄蜂 全场回放（英文原声） 04:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 老鹰VS黄蜂 全场回放（英文原声） 04:25
+${replace}/970812027
 #EXTINF:-1 tvg-id="爵士VS步行者" tvg-name="NBA 爵士VS步行者 罗森 05:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 爵士VS步行者 罗森 05:55
 ${replace}/970520704
 #EXTINF:-1 tvg-id="爵士VS步行者" tvg-name="NBA 爵士VS步行者 英文原声 05:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 爵士VS步行者 英文原声 05:55
