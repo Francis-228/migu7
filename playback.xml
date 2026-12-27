@@ -10698,116 +10698,179 @@
     <channel id="CETV1">
         <display-name lang="zh">CETV1</display-name>
     </channel>
-    <programme channel="CETV1" start="20261226233000 +0800" stop="20261227004000 +0800">
-        <title lang="zh">体育大思政课2(3)</title>
+    <programme channel="CETV1" start="20261227000000 +0800" stop="20261227003000 +0800">
+        <title lang="zh">体育大思政课2(4)</title>
     </programme>
-    <programme channel="CETV1" start="20261227004000 +0800" stop="20261227014200 +0800">
-        <title lang="zh">发现中国</title>
+    <programme channel="CETV1" start="20261227003000 +0800" stop="20261227005000 +0800">
+        <title lang="zh">放飞梦想青春歌会精华版(7)</title>
     </programme>
-    <programme channel="CETV1" start="20261227014200 +0800" stop="20261227021000 +0800">
-        <title lang="zh">影视公开课</title>
+    <programme channel="CETV1" start="20261227005000 +0800" stop="20261227012000 +0800">
+        <title lang="zh">发现中国(50)</title>
     </programme>
-    <programme channel="CETV1" start="20261227021000 +0800" stop="20261227024000 +0800">
-        <title lang="zh">影视公开课</title>
+    <programme channel="CETV1" start="20261227012000 +0800" stop="20261227015200 +0800">
+        <title lang="zh">发现中国(51)</title>
     </programme>
-    <programme channel="CETV1" start="20261227024000 +0800" stop="20261227032500 +0800">
-        <title lang="zh">纪录中国</title>
+    <programme channel="CETV1" start="20261227015200 +0800" stop="20261227022000 +0800">
+        <title lang="zh">影视公开课(7)</title>
     </programme>
-    <programme channel="CETV1" start="20261227032500 +0800" stop="20261227041300 +0800">
-        <title lang="zh">纪录中国</title>
+    <programme channel="CETV1" start="20261227022000 +0800" stop="20261227025000 +0800">
+        <title lang="zh">影视公开课(1)</title>
     </programme>
-    <programme channel="CETV1" start="20261227041300 +0800" stop="20261227044500 +0800">
-        <title lang="zh">发现中国</title>
+    <programme channel="CETV1" start="20261227025000 +0800" stop="20261227033500 +0800">
+        <title lang="zh">纪录中国(50)</title>
     </programme>
-    <programme channel="CETV1" start="20261227044500 +0800" stop="20261227051000 +0800">
-        <title lang="zh">长安书院</title>
+    <programme channel="CETV1" start="20261227033500 +0800" stop="20261227042300 +0800">
+        <title lang="zh">纪录中国(51)</title>
     </programme>
-    <programme channel="CETV1" start="20261227051000 +0800" stop="20261227060800 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227042300 +0800" stop="20261227045500 +0800">
+        <title lang="zh">发现中国(52)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227045500 +0800" stop="20261227050000 +0800">
+        <title lang="zh">国宝时刻(49):方形象纹金饰片</title>
+    </programme>
+    <programme channel="CETV1" start="20261227050000 +0800" stop="20261227053000 +0800">
+        <title lang="zh">长安书院(2)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227053000 +0800" stop="20261227060000 +0800">
+        <title lang="zh">绞杀1943(25)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227060000 +0800" stop="20261227060800 +0800">
+        <title lang="zh">国宝时刻(51):龙门寺</title>
     </programme>
     <programme channel="CETV1" start="20261227060800 +0800" stop="20261227070000 +0800">
-        <title lang="zh">电视剧</title>
+        <title lang="zh">绞杀1943(26)</title>
     </programme>
     <programme channel="CETV1" start="20261227070000 +0800" stop="20261227070500 +0800">
         <title lang="zh">中华人民共和国国歌</title>
     </programme>
     <programme channel="CETV1" start="20261227070500 +0800" stop="20261227075500 +0800">
-        <title lang="zh">电视剧</title>
+        <title lang="zh">不可能完成的任务(59)</title>
     </programme>
-    <programme channel="CETV1" start="20261227075500 +0800" stop="20261227084500 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227075500 +0800" stop="20261227082500 +0800">
+        <title lang="zh">不可能完成的任务(60)</title>
     </programme>
-    <programme channel="CETV1" start="20261227084500 +0800" stop="20261227093500 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227082500 +0800" stop="20261227084000 +0800">
+        <title lang="zh">课本中的苏轼(7)</title>
     </programme>
-    <programme channel="CETV1" start="20261227093500 +0800" stop="20261227102500 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227084000 +0800" stop="20261227084500 +0800">
+        <title lang="zh">国宝时刻(36):六方套瓶</title>
     </programme>
-    <programme channel="CETV1" start="20261227102500 +0800" stop="20261227111500 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227084500 +0800" stop="20261227091500 +0800">
+        <title lang="zh">不可能完成的任务(61)</title>
     </programme>
-    <programme channel="CETV1" start="20261227111500 +0800" stop="20261227120500 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227091500 +0800" stop="20261227093000 +0800">
+        <title lang="zh">课本里的非遗(3)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227093000 +0800" stop="20261227093500 +0800">
+        <title lang="zh">国宝时刻(41):七璜联珠组玉佩</title>
+    </programme>
+    <programme channel="CETV1" start="20261227093500 +0800" stop="20261227100500 +0800">
+        <title lang="zh">不可能完成的任务(62)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227100500 +0800" stop="20261227102000 +0800">
+        <title lang="zh">课本里的中国梦(1)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227102000 +0800" stop="20261227102500 +0800">
+        <title lang="zh">国宝时刻(45):青瓷盘口壶</title>
+    </programme>
+    <programme channel="CETV1" start="20261227102500 +0800" stop="20261227105500 +0800">
+        <title lang="zh">不可能完成的任务(63)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227105500 +0800" stop="20261227111500 +0800">
+        <title lang="zh">放飞梦想青春歌会精华版(6)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227111500 +0800" stop="20261227114500 +0800">
+        <title lang="zh">东北剿匪记(1)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227114500 +0800" stop="20261227120500 +0800">
+        <title lang="zh">放飞梦想青春歌会精华版(7)</title>
     </programme>
     <programme channel="CETV1" start="20261227120500 +0800" stop="20261227122500 +0800">
-        <title lang="zh">教育新闻直播间</title>
+        <title lang="zh">乐龄新闻直播间</title>
     </programme>
-    <programme channel="CETV1" start="20261227122500 +0800" stop="20261227131000 +0800">
-        <title lang="zh">中华史记</title>
+    <programme channel="CETV1" start="20261227122500 +0800" stop="20261227133000 +0800">
+        <title lang="zh">纪录中国(52)</title>
     </programme>
-    <programme channel="CETV1" start="20261227131000 +0800" stop="20261227132000 +0800">
-        <title lang="zh">对话教育</title>
+    <programme channel="CETV1" start="20261227133000 +0800" stop="20261227140000 +0800">
+        <title lang="zh">地道战(6)</title>
     </programme>
-    <programme channel="CETV1" start="20261227132000 +0800" stop="20261227133000 +0800">
-        <title lang="zh">先锋者说</title>
+    <programme channel="CETV1" start="20261227140000 +0800" stop="20261227142000 +0800">
+        <title lang="zh">长安书院(4)</title>
     </programme>
-    <programme channel="CETV1" start="20261227133000 +0800" stop="20261227142000 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227142000 +0800" stop="20261227145000 +0800">
+        <title lang="zh">地道战(7)</title>
     </programme>
-    <programme channel="CETV1" start="20261227142000 +0800" stop="20261227151000 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227145000 +0800" stop="20261227151000 +0800">
+        <title lang="zh">我们一起做飞机(2)</title>
     </programme>
     <programme channel="CETV1" start="20261227151000 +0800" stop="20261227152100 +0800">
         <title lang="zh">教育新闻直播间</title>
     </programme>
-    <programme channel="CETV1" start="20261227152100 +0800" stop="20261227161300 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227152100 +0800" stop="20261227155100 +0800">
+        <title lang="zh">地道战(8)</title>
     </programme>
-    <programme channel="CETV1" start="20261227161300 +0800" stop="20261227170500 +0800">
-        <title lang="zh">电视剧</title>
+    <programme channel="CETV1" start="20261227155100 +0800" stop="20261227161300 +0800">
+        <title lang="zh">艺术素养公开课:跟着大师学乐器</title>
     </programme>
-    <programme channel="CETV1" start="20261227170500 +0800" stop="20261227172000 +0800">
+    <programme channel="CETV1" start="20261227161300 +0800" stop="20261227164300 +0800">
+        <title lang="zh">地道战(9)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227164300 +0800" stop="20261227170500 +0800">
+        <title lang="zh">家长朋友圈</title>
+    </programme>
+    <programme channel="CETV1" start="20261227170500 +0800" stop="20261227172100 +0800">
         <title lang="zh">教育新闻直播间</title>
     </programme>
-    <programme channel="CETV1" start="20261227172000 +0800" stop="20261227183000 +0800">
-        <title lang="zh">纪录片</title>
+    <programme channel="CETV1" start="20261227172100 +0800" stop="20261227172900 +0800">
+        <title lang="zh">国宝时刻(46):三国彩绘漆盘</title>
+    </programme>
+    <programme channel="CETV1" start="20261227172900 +0800" stop="20261227173800 +0800">
+        <title lang="zh">国宝时刻(47):夏景山口待渡图</title>
+    </programme>
+    <programme channel="CETV1" start="20261227173800 +0800" stop="20261227180000 +0800">
+        <title lang="zh">放飞梦想青春歌会精华版(5)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227180000 +0800" stop="20261227183000 +0800">
+        <title lang="zh">家长朋友圈</title>
     </programme>
     <programme channel="CETV1" start="20261227183000 +0800" stop="20261227190000 +0800">
         <title lang="zh">全国教育新闻联播</title>
     </programme>
-    <programme channel="CETV1" start="20261227190000 +0800" stop="20261227194500 +0800">
+    <programme channel="CETV1" start="20261227190000 +0800" stop="20261227193000 +0800">
         <title lang="zh">转播中央台新闻联播</title>
     </programme>
-    <programme channel="CETV1" start="20261227194500 +0800" stop="20261227200000 +0800">
-        <title lang="zh">全球连线 周观天下</title>
+    <programme channel="CETV1" start="20261227193000 +0800" stop="20261227194500 +0800">
+        <title lang="zh">成语里的人生(14):筚路蓝缕</title>
     </programme>
-    <programme channel="CETV1" start="20261227200000 +0800" stop="20261227204500 +0800">
+    <programme channel="CETV1" start="20261227194500 +0800" stop="20261227200000 +0800">
+        <title lang="zh">全球连线周观天下(51)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227200000 +0800" stop="20261227202600 +0800">
         <title lang="zh">长安街</title>
     </programme>
-    <programme channel="CETV1" start="20261227204500 +0800" stop="20261227212500 +0800">
-        <title lang="zh">校园歌曲工作坊</title>
+    <programme channel="CETV1" start="20261227202600 +0800" stop="20261227204000 +0800">
+        <title lang="zh">国宝时刻2(12)</title>
     </programme>
-    <programme channel="CETV1" start="20261227212500 +0800" stop="20261227221500 +0800">
-        <title lang="zh">家长朋友圈</title>
+    <programme channel="CETV1" start="20261227204000 +0800" stop="20261227211000 +0800">
+        <title lang="zh">校园歌曲工作坊(35)</title>
     </programme>
-    <programme channel="CETV1" start="20261227221500 +0800" stop="20261227230000 +0800">
-        <title lang="zh">博物馆之夜</title>
+    <programme channel="CETV1" start="20261227211000 +0800" stop="20261227221000 +0800">
+        <title lang="zh">汉语桥世界大学生中文比赛总决赛</title>
     </programme>
-    <programme channel="CETV1" start="20261227230000 +0800" stop="20261227235000 +0800">
-        <title lang="zh">等着我</title>
+    <programme channel="CETV1" start="20261227221000 +0800" stop="20261227230000 +0800">
+        <title lang="zh">汉语桥世界大学生中文比赛总决赛</title>
     </programme>
-    <programme channel="CETV1" start="20261227235000 +0800" stop="20261228000000 +0800">
-        <title lang="zh">等着我</title>
+    <programme channel="CETV1" start="20261227230000 +0800" stop="20261227230900 +0800">
+        <title lang="zh">国宝时刻(49):方形象纹金饰片</title>
+    </programme>
+    <programme channel="CETV1" start="20261227230900 +0800" stop="20261227232000 +0800">
+        <title lang="zh">国宝时刻(19):珐华彩贴金梅瓶</title>
+    </programme>
+    <programme channel="CETV1" start="20261227232000 +0800" stop="20261227233000 +0800">
+        <title lang="zh">国宝时刻2(12)</title>
+    </programme>
+    <programme channel="CETV1" start="20261227233000 +0800" stop="20261228000000 +0800">
+        <title lang="zh">体育大思政课2(5)</title>
     </programme>
     <channel id="CETV2">
         <display-name lang="zh">CETV2</display-name>
